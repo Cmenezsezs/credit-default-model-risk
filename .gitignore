@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+*.egg-info/
+# Artefatos gerados (mantém só a pasta)
+outputs/*
+!outputs/.gitkeep
